@@ -1,0 +1,6 @@
+[ui]
+hideSidebarNav = true
+toolbarMode = "minimal"
+
+[server]
+enableStaticServing = true
